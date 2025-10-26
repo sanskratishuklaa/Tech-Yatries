@@ -1,14 +1,11 @@
-# ---- Python ----
+# ==============================
+# 🔹 PYTHON / FLASK BACKEND IGNORE
+# ==============================
+
+# ---- Python Bytecode ----
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.log
-*.sqlite3
-instance/
-.env
-*.env
-.env.*
+*.py[cod]
+*$py.class
 
 # ---- Virtual Environment ----
 venv/
@@ -22,18 +19,97 @@ bin/
 Lib/
 Include/
 
-# ---- VS Code / IDE ----
+# ---- Environment Files ----
+.env
+*.env
+.env.*
+.env.bak
+.env.local
+.env.example
+
+# ---- Flask / Instance ----
+instance/
+*.sqlite3
+*.db
+*.db-journal
+
+# ---- Logs / Runtime ----
+*.log
+logs/
+*.pid
+*.seed
+*.bak
+*.tmp
+
+# ---- Migrations ----
+migrations/
+alembic/
+alembic.ini
+
+# ---- Testing / Coverage ----
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.pytest_cache/
+.tox/
+.junit/
+.pyre/
+
+# ---- Build / Distribution ----
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+MANIFEST
+
+# ---- IDE / Editor ----
 .vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
+*.iml
 
-# ---- OS Generated ----
+# ---- OS / System Files ----
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# ---- Build / Dist ----
-build/
-dist/
-*.eg*
+# ---- Temporary / Backup ----
+*~
+*.swp
+*.swo
+*.orig
+
+# ---- Project Docs (auto builds) ----
+docs/_build/
+docs/.DS_Store
+
+# ---- Cache ----
+__pypackages__/
+pip-wheel-metadata/
+pip-log.txt
+
+# ---- Config / Secrets ----
+config/*.local.json
+config/*.secret.json
+
+# ---- Notebook Checkpoints ----
+.ipynb_checkpoints/
+
+# ---- PyInstaller ----
+*.manifest
+*.spec
+
+# ---- MyPy / Type Checking ----
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ---- Flask Specific ----
+flask_session/
