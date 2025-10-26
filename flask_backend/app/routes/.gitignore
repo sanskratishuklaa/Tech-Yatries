@@ -1,0 +1,39 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+instance/
+.env
+*.env
+.env.*
+
+# ---- Virtual Environment ----
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+*.venv/
+Scripts/
+bin/
+Lib/
+Include/
+
+# ---- VS Code / IDE ----
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ---- OS Generated ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Build / Dist ----
+build/
+dist/
+*.eg*
